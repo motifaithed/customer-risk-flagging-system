@@ -1,0 +1,20 @@
+{
+  "name": "customer-risk-flagging-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "pnpm --filter api dev",
+    "dev:web": "pnpm --filter web dev",
+    "test:api": "pnpm --filter api test",
+    "test:web": "pnpm --filter web test",
+    "test": "pnpm --filter api test && pnpm --filter web test",
+    "build": "pnpm --filter shared build && pnpm --filter api build && pnpm --filter web build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
